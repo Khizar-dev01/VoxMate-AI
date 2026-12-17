@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# VoxMate AI - OPTIONAL offline speech recognition (Whisper)
+#
+# The basic application does NOT need this file. Install only if you want
+# fully offline recognition:
+#
+#     pip install -r requirements-whisper.txt
+#
+# Notes:
+# - openai-whisper pulls in PyTorch (several GB) on first install.
+# - ffmpeg must be on PATH for Whisper to read audio
+#   (winget install Gyan.FFmpeg  or  https://ffmpeg.org/download.html)
+# - first use downloads the model selected by VOXMATE_WHISPER_MODEL
+#   (tiny / base / small ...).
+# ---------------------------------------------------------------------------
+
+openai-whisper>=20231117

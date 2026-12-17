@@ -1,0 +1,24 @@
+# ---------------------------------------------------------------------------
+# VoxMate AI - Python dependencies (Python 3.10+)
+# Install with:  pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+
+# Speech-to-text (SpeechRecognition wraps the free Google Web Speech API,
+# which requires internet connectivity but no API key)
+SpeechRecognition>=3.10,<4.0
+
+# Microphone input. Official Windows wheels exist for Python 3.8-3.13;
+# if installation fails on your machine see README section 10 (Troubleshooting).
+PyAudio>=0.2.13
+
+# Offline text-to-speech (uses the built-in SAPI5 voices on Windows)
+pyttsx3>=2.90
+
+# HTTP client for the Open-Meteo weather API and the MediaWiki API
+requests>=2.31
+
+# Optional .env configuration file support
+python-dotenv>=1.0
+
+# --- development / testing --------------------------------------------------
+pytest>=8.0

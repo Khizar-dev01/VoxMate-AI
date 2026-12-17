@@ -1,0 +1,14 @@
+# VoxMate AI demo script - replays spoken-style commands in the GUI.
+# Run with:  python app.py --demo demo/demo_commands.txt
+# Format:    say:<command>   or   wait:<seconds>
+wait:1.0
+say:hello
+wait:0.5
+say:what time is it
+wait:0.6
+say:what is the weather in Karachi
+wait:1.2
+say:who is alan turing
+wait:1.2
+say:what can you do
+wait:0.8
